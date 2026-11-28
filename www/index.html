@@ -7,11 +7,11 @@
 <style>
 * { box-sizing: border-box; }
 html, body {
-  margin: 0; height: 100%;
+  margin: 0; min-height: 100%;
   font-family: "Trebuchet MS", Verdana, sans-serif;
   color: #f1eefc;
   -webkit-user-select: none; user-select: none;
-  touch-action: none;
+  touch-action: pan-y;
 }
 body {
   background: #17162e;
@@ -20,7 +20,8 @@ body {
     radial-gradient(ellipse 55% 45% at 82% 50%, rgba(111,227,160,.12), transparent),
     radial-gradient(ellipse 65% 55% at 50% 95%, rgba(232,163,61,.10), transparent);
   display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
+  align-items: center; justify-content: safe center;
+  min-height: 100vh; min-height: 100dvh;
   gap: 4vh; padding: 16px;
 }
 h1 { margin: 0; font-size: clamp(1.6rem, 5.4vh, 3rem); letter-spacing: 2px; }
@@ -45,6 +46,8 @@ a.karte:active { transform: scale(.97); }
 .schaf .titel { color: #fff7e0; }
 .snake { background: linear-gradient(160deg, #35325f, #221f4c 70%); border-color: #7b74e8; }
 .snake .titel { color: #f1eefc; }
+.stern { background: linear-gradient(160deg, #1a2046, #2e2460 70%); border-color: #ffd24a; }
+.stern .titel { color: #ffd24a; }
 .aufstieg { background: linear-gradient(160deg, #8a5a1e, #2b1f0e 70%); border-color: #e8a33d; }
 .aufstieg .titel { color: #fff7e0; }
 </style>
@@ -75,6 +78,12 @@ a.karte:active { transform: scale(.97); }
     <div class="emoji">&#128013;</div>
     <div class="titel">Snake</div>
     <div class="text">Füttere die Schlange&ensp;&#183;&ensp;Wischen zum Lenken</div>
+    <div class="text">empfohlenes Alter: 6+ Jahre</div>
+  </a>
+  <a class="karte stern" href="weg-nach-bethlehem/index.html">
+    <div class="emoji">&#11088;</div>
+    <div class="titel">Weg nach Bethlehem</div>
+    <div class="text">Folge dem Stern zur Krippe&ensp;&#183;&ensp;4 Zonen&ensp;&#183;&ensp;Adventskalender</div>
     <div class="text">empfohlenes Alter: 6+ Jahre</div>
   </a>
 </div>
